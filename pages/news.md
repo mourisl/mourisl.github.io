@@ -5,6 +5,7 @@ permalink: /news
 ---
 
 # News and Events
+- **[2026/12]** Junyang Deng and Keyi Kong join the lab for their Dartmouth QBS PhD rotations. Welcome!
 - **[2026/09]** [Centrifuger](https://github.com/mourisl/centrifuger) can now conduct taxonomic classification against a protein database. We design a new run-block compression scheme that is suitable for amino acid alphabet and the preprint is at [Biorxiv](https://www.biorxiv.org/content/10.64898/2026.09.17.752512v1).
 - **[2026/09]** Ziyu (Eric) Liu joins the lab for his Dartmouth QBS PhD rotation. Welcome! 
 - **[2026/08]** <span style="color:red">Our lab receives its first NIH R01 grant! This NIH NIAID grant will study the TCR and microbe interactions from publicly available sequencing data.</span> 
